@@ -3,8 +3,8 @@ import Portfolio from '@/components/Portfolio';
 import '@/styles/global.css';
 
 const siteUrl = "https://hnamhocit.vercel.app";
-const title = "Hoàng Nam (hnamhocit) — Fullstack AI Engineering & Systems Architect";
-const description = "Portfolio cá nhân của Nguyễn Hoàng Nam (hnamhocit) — Kỹ sư Fullstack AI Engineering, Systems Architecture và tác giả hệ sinh thái VNTEZ.";
+const title = "Hoàng Nam (hnamhocit) — Full-stack & AI Engineer";
+const description = "Portfolio cá nhân của Nguyễn Hoàng Nam (hnamhocit) — Xây dựng nền tảng BaaS (vntez), kiến trúc Multi-tenant RAG và công cụ CLI cho hệ sinh thái TypeScript (code-doctor).";
 const author = "Nguyễn Hoàng Nam (hnamhocit)";
 
 const personSchema = {
@@ -14,7 +14,7 @@ const personSchema = {
   "alternateName": ["hnamhocit", "Hoàng Nam", "Nam Nguyen"],
   "url": siteUrl,
   "image": `${siteUrl}/avatar.png`,
-  "jobTitle": "Fullstack AI Engineer",
+  "jobTitle": "Full-stack & AI Engineer",
   "sameAs": [
     "https://github.com/hnamhocit",
     "https://linkedin.com/in/hnamhocit",
@@ -23,14 +23,14 @@ const personSchema = {
     "https://vntez.vercel.app"
   ],
   "knowsAbout": [
-    "Fullstack AI Engineering",
-    "ASP.NET Core",
-    "NestJS",
+    "Full-stack & AI Engineering",
+    "Multi-tenant RAG",
     "TypeScript",
     "Next.js",
-    "Flutter",
-    "Cloudflare Edge Workers",
-    "Distributed Systems"
+    "Node.js",
+    "PostgreSQL",
+    "Docker",
+    "Cloudflare"
   ]
 };
 ---
@@ -49,8 +49,18 @@ const personSchema = {
 		<meta name="title" content={title} />
 		<meta name="description" content={description} />
 		<meta name="author" content={author} />
-		<meta name="keywords" content="hnamhocit, Hoàng Nam, Nguyễn Hoàng Nam, hoang nam hnamhocit, vntez, Fullstack AI Engineering, ASP.NET Core, NestJS, Cloudflare Edge" />
+		<meta name="keywords" content="hnamhocit, Hoàng Nam, Nguyễn Hoàng Nam, vntez, code-doctor, AniVFX, Full-stack & AI Engineer, TypeScript, Next.js, Node.js, PostgreSQL, Docker, Cloudflare" />
 		<meta name="robots" content="index, follow" />
+
+		<!-- Prevent theme flash -->
+		<script is:inline>
+			(function() {
+				const saved = localStorage.getItem('theme');
+				if (saved === 'dark') {
+					document.documentElement.classList.add('dark');
+				}
+			})();
+		</script>
 		
 		<!-- Open Graph / Facebook -->
 		<meta property="og:type" content="profile" />
